@@ -73,6 +73,8 @@ This project is an educational and informational guide, not a promise of income 
 
 Developed by Mickoryn
 
+© 2026 Mickoryn. All rights reserved.
+
 ---
 
 If you find this project useful, feel free to explore the repository and share feedback.
