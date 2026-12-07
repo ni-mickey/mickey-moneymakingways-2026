@@ -53,14 +53,6 @@ money-making-2026/
 
 The project is organised into separate HTML, CSS, and JavaScript files to make future editing and maintenance easier.
 
-## Run Locally
-
-1. Clone or download this repository.
-2. Open the project folder.
-3. Open `index.html` in a modern web browser.
-
-No build or installation command is needed.
-
 ## Deployment
 
 This is a static website and can be hosted using GitHub Pages or another static-site hosting provider. For GitHub Pages, open the repository's **Settings → Pages**, choose the deployment source and branch, and save the configuration.
@@ -74,7 +66,3 @@ This project is an educational and informational guide, not a promise of income 
 Developed by Mickoryn
 
 © 2026 Mickoryn. All rights reserved.
-
----
-
-If you find this project useful, feel free to explore the repository and share feedback.
